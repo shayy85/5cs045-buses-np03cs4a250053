@@ -1,0 +1,12 @@
+body {
+  margin:20px;
+  padding:30px;
+  font-family:Arial,sans-serif;
+  background:#f5f5f5;
+}
+
+table, th, td {
+  margin: 10px;
+  padding: 5px;
+  border: 1px solid;
+}
